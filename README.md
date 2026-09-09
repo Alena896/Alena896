@@ -1,16 +1,14 @@
-## Hi there 👋
+Привет! Я Алёна — Backend Developer & Data Engineer 🦊 
 
-<!--
-**Alena896/Alena896** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студентка 2 курса очного отделения КГУ им. К.Э. Циолковского по направлению **«Информационные системы и технологии» (ИСиТ)**. Специализируюсь на проектировании архитектуры серверных приложений, инфобез-валидации данных и работе с реляционными СУБД.
 
-Here are some ideas to get you started:
+🛠️ Технологический стек / Порты:
+- **Languages:** Python 3, JavaScript (в процессе изучения), Go (Golang)
+- **DataBases:** PostgreSQL, pgAdmin
+- **Tools & Tech:** Git, GitHub, psycopg2, регулярные выражения (re), dotenv
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Мои ключевые проекты на проде:
+- **KGU_Bunker_Analytics:** Монолитная бэкенд CRM-система автоматизации и учета жильцов общежития КГУ со сквозной интеграцией PostgreSQL, фаерволами вместимости комнат (`COUNT/AND`), блэклистами цензуры и изолированными переменными окружения.
+- **Gym_Progress_Analytics (In Development):** Прогрессивный спортивный бэкенд-дневник учета силовых тренировок с автоматическим расчётом 1ПМ (одноповторного максимума) и вложенными циклами фиксации рабочих подходов.
+
+*Открыта к оплачиваемым онлайн-стажировкам и проектной практике в ИТ-индустрии!*
